@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "deftfps",
+  "version": "${version}",
+  "name": "DEFTFPS",
+  "description": "A standalone performance renderer project for Minecraft 1.16.5.",
+  "authors": ["FyreDeft"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.fyredeft.deftfps.DeFtfpsClient"]
+  },
+  "mixins": [
+    "deftfps.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.11.7",
+    "fabric": "*",
+    "minecraft": "1.16.5",
+    "java": ">=8"
+  }
+}

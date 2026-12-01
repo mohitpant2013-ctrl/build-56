@@ -1,0 +1,19 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.fyredeft.deftfps.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "SpriteMixin",
+    "EntityLodMixin",
+    "LeafCullingMixin",
+    "WorldChunkMixin",
+    "VertexBufferAccessor",
+    "WorldRendererAccessor",
+    "WorldRendererChunkInfoAccessor",
+    "WorldRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
